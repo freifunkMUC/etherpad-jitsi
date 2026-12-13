@@ -1,0 +1,6 @@
+{"parts": [{"name": "ep_ffmuc_meetpad", "hooks": {
+  "expressCreateServer": "ep_ffmuc_meetpad/expire:start",
+  "shutdown": "ep_ffmuc_meetpad/expire:stop",
+  "padDefaultContent": "ep_ffmuc_meetpad/welcome:padDefaultContent",
+  "padLoad": "ep_ffmuc_meetpad/welcome:padLoad"
+}}]}

@@ -1,0 +1,13 @@
+{
+  "title": "etherpad-jitsi smoke test",
+  "ip": "0.0.0.0",
+  "port": 9001,
+  "dbType": "rustydb",
+  "dbSettings": {"filename": "/tmp/pads.db"},
+  "authenticationMethod": "apikey",
+  "users": {},
+  "loglevel": "INFO",
+  "updates": {"tier": "off"},
+  "privacy": {"updateCheck": false, "pluginCatalog": false},
+  "ep_ffmuc_meetpad": {"delay": 4, "interval": 2}
+}

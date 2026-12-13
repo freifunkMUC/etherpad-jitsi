@@ -1,0 +1,8 @@
+{
+  "name": "ep_ffmuc_meetpad",
+  "version": "1.1.0",
+  "description": "Etherpad for the shared document of Jitsi Meet: new pads start with a notice, pads are removed a set time after their last edit",
+  "license": "Apache-2.0",
+  "private": true,
+  "peerDependencies": {"ep_etherpad-lite": ">=3.0.0"}
+}
