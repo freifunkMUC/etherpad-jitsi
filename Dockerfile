@@ -5,4 +5,6 @@ USER root
 COPY ep_ffmuc_meetpad /opt/etherpad-lite/local_plugins/ep_ffmuc_meetpad
 RUN cd /opt/etherpad-lite && pnpm run plugins i --path /opt/etherpad-lite/local_plugins/ep_ffmuc_meetpad \
  && chown -R etherpad:root /opt/etherpad-lite/local_plugins /opt/etherpad-lite/src/node_modules/ep_ffmuc_meetpad
+# The server runs with node alone: drop the build tool and its CVEs from the image
+RUN rm -rf /usr/local/lib/node_modules/pnpm /usr/local/bin/pnpm
 USER etherpad
